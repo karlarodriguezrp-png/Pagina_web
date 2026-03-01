@@ -1,0 +1,51 @@
+*{
+padding:0px;
+margin:0px;
+}
+#Encabezado{
+margin: auto;
+width: 500px;
+height: 10px;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+ul,ol{
+list-style: none;
+}
+
+.Navegador li a{
+background-color:cornflowerblue;
+color: honeydew;
+text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+text-decoration: none;
+padding: 10px 15px;
+display: block;
+}
+
+.Navegador > li{
+float: left;
+}
+
+.Navegador li a:hover{
+background-color:skyblue;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.Navegador li ul{
+display:none;
+position: absolute;
+min-width: 140px;
+}
+
+.Navegador li:hover > ul{
+display: block;
+}
+
+.Navegador li ul li{
+position: relative;
+}
+
+.Navegador li ul li ul{
+right: -140px;
+top: 0px;
+}
